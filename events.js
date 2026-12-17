@@ -20,7 +20,7 @@
 
 const EVENTS = [
  {
-    date: "2027-01-27",
+    date: "2027-01-24",
     time: "14:00 - 15:00",
     title: "Séance d'initiation - Jeunes (moins de 16 ans) - GRATUIT",
     title_en: "Beginner session (séance d'initiation) - Children (below 16 years) - Free",
