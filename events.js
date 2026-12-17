@@ -20,10 +20,10 @@
 
 const EVENTS = [
  {
-    date: "2026-12-13",
+    date: "2027-01-27",
     time: "14:00 - 15:00",
-    title: "Séance d'initiation - Jeunes (moins de 14 ans) - GRATUIT",
-    title_en: "Beginner session (séance d'initiation) - Children (below 14 years) - Free",
+    title: "Séance d'initiation - Jeunes (moins de 16 ans) - GRATUIT",
+    title_en: "Beginner session (séance d'initiation) - Children (below 16 years) - Free",
     place: "Gymnase Pablo Picasso",
     details: "Découvrez le cricket avec nos entraîneurs. Aucune expérience requise, matériel fourni.",
     details_en: "Discover cricket with our coaches. No experience needed, equipment provided.",
@@ -53,13 +53,13 @@ const EVENTS = [
     tag_en: "Training"
   }*/
   {
-    date: "2026-12-13",
-    time: "15:00 - 20:00",
-    title: "Entraînement et Match",
-    title_en: "Training and Match",
+    date: "2027-01-10",
+    time: "08:00 - 20:00",
+    title: "Trophée Nouvel An",
+    title_en: "New Year Indoor Cup",
     place: "Gymnase Pablo Picasso",
-    details: "Match pour les membres de club.Entrée gratuite pour assister au match!!!",
-    details_en: "Match for club members.Entry free to watch the match!!!",
+    details: "Tournoi de 14 équipes" /*"Match pour les membres de club.Entrée gratuite pour assister au match!!!"*/,
+    details_en: "Tournament of 14 teams" /*"Match for club members.Entry free to watch the match!!!"*/,
     tag: "Match",
     tag_en: "Match"
   }   
