@@ -51,7 +51,7 @@ header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;backgroun
 .lang button{background:none;border:0;color:#fff;font:600 .82rem "Figtree",sans-serif;padding:6px 10px;cursor:pointer}
 .lang button[aria-pressed="true"]{background:#fff;color:var(--navy)}
 .menu-btn{display:none;margin-left:auto;background:none;border:2px solid rgba(255,255,255,.5);color:#fff;border-radius:10px;padding:6px 12px;font:600 .95rem "Figtree",sans-serif;cursor:pointer}
-@media (max-width:1180px){
+@media (max-width:1160px){
   .menu-btn{display:block}
   .links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;background:var(--navy);padding:12px 20px 20px;gap:6px}
   .links.open{display:flex}
@@ -207,3 +207,48 @@ textarea{min-height:140px;resize:vertical}
 footer{background:var(--ink);color:var(--paper);padding:40px 0}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
 .foot p{opacity:.75;font-size:.95rem}
+
+/* ---------- Donations ---------- */
+.donate{background:var(--navy);color:#fff}
+.eyebrow{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:18px}
+.donate-title{max-width:22ch;color:#fff}
+.donate-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:start;margin-top:40px}
+.donate-text{display:grid;gap:18px}
+.donate-text p{opacity:.92}
+.donate-text .lead{font-size:1.15rem;opacity:1}
+.donate-text h3{color:var(--sun);margin-top:8px}
+.uses{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.uses li{display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start}
+.uses svg{width:26px;height:26px;padding:4px;border-radius:50%;background:var(--pitch);color:#fff}
+.goal{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;background:var(--sun);color:var(--navy);border-radius:var(--radius-lg);padding:22px 26px;margin-top:6px;font-weight:600}
+.goal-label{width:100%;font-size:.85rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.goal-amount{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(2.6rem,6vw,3.6rem);line-height:1}
+.tax{background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.18);border-radius:var(--radius-lg);padding:24px 26px;display:grid;gap:12px}
+.tax h3{margin:0}
+.calc{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;background:#fff;color:var(--ink);border-radius:var(--radius-sm);padding:14px 16px}
+.calc label{font-weight:700}
+.calc-in{display:flex;align-items:center;gap:6px;font-weight:700}
+.calc input{width:96px;padding:8px 10px;border:2px solid var(--line);font-weight:700}
+.calc input:focus{border-color:var(--pitch)}
+.calc-out{margin:0;opacity:1!important}
+.calc-out b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.5rem;color:var(--pitch-dark)}
+.deadline{background:var(--red);color:#fff;opacity:1!important;font-weight:700;border-radius:var(--radius-sm);padding:10px 14px}
+.deadline[hidden]{display:none}
+.secure-line{font-weight:600}
+.sign{font-weight:700;opacity:1!important}
+.sign em{font-weight:500;opacity:.85}
+.donate-form{position:sticky;top:calc(90px + env(safe-area-inset-top,0px))}
+.donate-form .form-embed{border:0}
+.donate-form .form-embed iframe{height:750px}
+.donate .form-alt{color:rgba(255,255,255,.8)}
+.donate .form-alt a{color:var(--sun)}
+@media (max-width:900px){.donate-grid{grid-template-columns:1fr}.donate-form{position:static}}
+
+/* tighter menu between tablet and wide screens */
+@media (min-width:1161px) and (max-width:1380px){
+  .nav{gap:14px}
+  .brand small{display:none}
+  .links{gap:0}
+  .links a{padding:8px 8px;font-size:.9rem}
+  .lang{margin-left:6px}
+}

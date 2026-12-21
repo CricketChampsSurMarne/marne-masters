@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marne Masters Club de Cricket</title>
+<meta name="description" content="Marne Masters Club de Cricket. One ball at a time, One Match at a time. Ouvert à tous, débutants bienvenus.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="logo.png">
+<meta property="og:image" content="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>
+  /* Placeholder badge shown until a logo.png file is added next to this page */
+  window.LOGO_FALLBACK = "data:image/svg+xml;utf8," + encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">' +
+    '<circle cx="100" cy="100" r="96" fill="#1B2A6B"/>' +
+    '<circle cx="100" cy="100" r="84" fill="none" stroke="#FFC93C" stroke-width="4"/>' +
+    '<text x="100" y="112" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="62" font-weight="900" fill="#fff">MM</text>' +
+    '<text x="100" y="146" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#FFC93C" letter-spacing="3">CRICKET</text>' +
+    '<circle cx="100" cy="52" r="13" fill="#D7263D"/>' +
+    '<path d="M91 44 Q100 52 91 60 M109 44 Q100 52 109 60" stroke="#fff" stroke-width="1.6" fill="none"/>' +
+    '</svg>');
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="tricolore" aria-hidden="true"></div>
+<header class="top">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="#top">
+      <img src="logo.png" alt="" onerror="this.onerror=null;this.src=LOGO_FALLBACK">
+      <span>Marne Masters<small>Club de Cricket</small></span>
+    </a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="links" data-i18n="menu">Menu</button>
+    <div class="links" id="links">
+      <a href="#about" data-i18n="nav_about">Le club</a>
+      <a href="#events" data-i18n="nav_events">Événements</a>
+      <a href="#juniors" data-i18n="nav_juniors">Jeunes</a>
+      <a href="#where" data-i18n="nav_where">Où jouer</a>
+      <a href="#sponsors" data-i18n="nav_sponsors">Partenaires</a>
+      <a href="#don" data-i18n="nav_don">Faire un don</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+      <a href="inscription.html" class="cta" data-i18n="nav_join">Inscription</a>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+        <button type="button" data-lang="fr" aria-pressed="true" lang="fr">FR</button>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 class="slogan"><span>One ball at a time,</span><span>One Match at a time</span></h1>
+        <p class="lead" data-i18n="hero_lead">Marne Masters Club de Cricket. Ouvert à tous, aucune expérience requise.</p>
+        <div class="btns">
+          <a class="btn btn-sun" href="inscription.html" data-i18n="hero_join">S’inscrire au club</a>
+          <a class="btn btn-ghost" href="#events" data-i18n="hero_events">Voir les événements</a>
+        </div>
+      </div>
+      <div class="badge-wrap">
+        <img class="badge" src="logo.png" alt="Logo Marne Masters Club de Cricket" onerror="this.onerror=null;this.src=LOGO_FALLBACK">
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="intro">
+        <h2 data-i18n="about_title">Ce que nous faisons</h2>
+        <p data-i18n-html="about_intro">Le cricket est suivi par plus de <span class="fans">2,5 milliards</span> de fans dans le monde. Nous voulons que chacun, ici, puisse le découvrir et y jouer.</p>
+      </div>
+      <div class="pillars">
+        <div class="pillar">
+          <div class="ico" style="background:#E2F3E8" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0E7A3D" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+          </div>
+          <div><h3 data-i18n="p1_t">Faire connaître le cricket</h3><p data-i18n="p1_d">Un des sports les plus suivis au monde, encore peu connu en France. Nous le faisons découvrir autour de nous.</p></div>
+        </div>
+        <div class="pillar">
+          <div class="ico" style="background:#FFF3D1" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#B07A00" stroke-width="2.2" stroke-linecap="round"><path d="M3 8l9-4 9 4-9 4z"/><path d="M7 10v5c3 2 7 2 10 0v-5"/></svg>
+          </div>
+          <div><h3 data-i18n="p2_t">Initier et former</h3><p data-i18n="p2_d">Des séances pour apprendre aux habitants les règles, les gestes et le plaisir du jeu.</p></div>
+        </div>
+        <div class="pillar">
+          <div class="ico" style="background:#FCE4E7" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#D7263D" stroke-width="2.2" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M2 20c0-3.5 2.7-6 6-6s6 2.5 6 6M14 20c0-2.6 1.4-4.6 3-4.6s4 1.4 4 4.6"/></svg>
+          </div>
+          <div><h3 data-i18n="p3_t">Équipes jeunes et féminines</h3><p data-i18n="p3_d">En France, le cricket se joue surtout entre hommes. Nous voulons être l'un des premiers clubs français avec de vraies équipes jeunes et féminines.</p></div>
+        </div>
+        <div class="pillar">
+          <div class="ico" style="background:#E3E7F7" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1B2A6B" stroke-width="2.2" stroke-linecap="round"><path d="M12 21s-8-4.6-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.4-8 11-8 11z"/></svg>
+          </div>
+          <div><h3 data-i18n="p4_t">Ouvert à tous</h3><p data-i18n="p4_d">Aucune expérience requise. Venez simplement avec l'envie de jouer et de vous amuser.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <div class="values">
+    <div class="wrap">
+      <p data-i18n="values_lead">Nous respectons et défendons les valeurs de la République.</p>
+      <div class="values-row" lang="fr">
+        <b>Liberté</b><b>Égalité</b><b>Fraternité</b><b>Laïcité</b>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- DONATIONS -->
+  <section id="don" class="donate">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="dn_eyebrow">Faire un don</p>
+      <h2 class="donate-title" data-i18n="dn_title">Le cricket, ici et pour tous : aidez-nous à faire grandir le club !</h2>
+      <div class="donate-grid">
+        <div class="donate-text">
+          <p class="lead" data-i18n="dn_p1">Le Marne Masters Club de Cricket rassemble des passionnés de tous horizons autour de l'un des sports les plus populaires au monde. Débutants curieux, joueurs confirmés, jeunes et moins jeunes : chez nous, chacun trouve sa place, dans le respect, l'esprit d'équipe et le fair-play qui font l'âme du cricket.</p>
+          <p data-i18n="dn_p2">Mais faire vivre le cricket a un coût. Battes, casques, protections, balles, filets d'entraînement, location de terrain, inscriptions aux tournois… Les cotisations de nos membres ne suffisent pas à tout couvrir.</p>
+          <h3 data-i18n="dn_uses_t">Votre don servira directement à :</h3>
+          <ul class="uses">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span data-i18n="dn_u1">équiper les nouveaux joueurs en matériel de protection, pour que personne ne renonce faute de moyens ;</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span data-i18n="dn_u2">financer nos créneaux d'entraînement et la location du terrain ;</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span data-i18n="dn_u3">participer aux championnats et aux tournois ;</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span data-i18n="dn_u4">organiser des séances d'initiation gratuites pour faire découvrir le cricket autour de nous.</span></li>
+          </ul>
+          <div class="goal">
+            <span class="goal-label" data-i18n="dn_goal_l">Notre objectif</span>
+            <span class="goal-amount">2&nbsp;000&nbsp;€</span>
+            <span data-i18n="dn_goal_d">pour lancer la saison 2027 dans les meilleures conditions.</span>
+          </div>
+          <div class="tax">
+            <h3 data-i18n="dn_tax_t">Un geste qui vous coûte moins que vous ne le pensez</h3>
+            <p data-i18n="dn_tax_d">Votre don ouvre droit à une réduction d'impôt de 66 % de son montant, dans la limite de 20 % de votre revenu imposable. Un don de 50 € ne vous revient ainsi qu'à 17 €.</p>
+            <div class="calc">
+              <label for="dn-amount" data-i18n="dn_calc_l">Si je donne</label>
+              <div class="calc-in"><input id="dn-amount" type="number" min="1" step="1" value="50" inputmode="numeric"><span>€</span></div>
+              <p class="calc-out"><span data-i18n="dn_calc_r">il me revient réellement à</span> <b id="dn-cost">17 €</b></p>
+            </div>
+            <p class="deadline" id="dn-deadline" data-i18n="dn_deadline">Donnez avant le 31 décembre pour en profiter dès votre déclaration de revenus 2026.</p>
+          </div>
+          <p class="secure-line" data-i18n="dn_secure">Paiement 100 % sécurisé via HelloAsso, qui ne prélève aucune commission : l'intégralité de votre don revient au club.</p>
+          <p class="sign"><span data-i18n="dn_thanks">Chaque euro compte. Merci de faire partie de l'aventure !</span><br><em data-i18n="dn_sign">L'équipe du Marne Masters Club de Cricket</em></p>
+        </div>
+        <div class="donate-form">
+          <div class="form-embed">
+            <iframe id="ha-don" src="https://www.helloasso.com/associations/marne-masters-club-de-cricket/formulaires/1/widget" title="HelloAsso : faire un don" loading="lazy" allow="payment 'self' https://paymenthub.helloassopay.com https://helloasso.com" allowtransparency="true" scrolling="auto"></iframe>
+          </div>
+          <p class="form-alt"><span data-i18n="jr_alt">Le formulaire ne s'affiche pas ?</span> <a href="https://www.helloasso.com/associations/marne-masters-club-de-cricket/formulaires/1" target="_blank" rel="noopener" data-i18n="dn_open">Faire un don sur HelloAsso</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section id="events" class="events">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="events_title">Prochains événements</h2>
+        <p data-i18n="events_sub">Séances d'initiation, entraînements et matchs. Venez essayer, c'est le meilleur moyen de commencer.</p>
+      </div>
+      <div class="event-list" id="event-list" aria-live="polite"></div>
+    </div>
+  </section>
+
+
+  <!-- JUNIORS -->
+  <section id="juniors">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="jr_title">Entraînement des jeunes</h2>
+        <p data-i18n="jr_sub">Parents, inscrivez vos enfants à nos séances du dimanche avec le formulaire ci-dessous.</p>
+      </div>
+      <div class="juniors-grid">
+        <aside class="jcard">
+          <div class="when"><span data-i18n="jr_day">Chaque dimanche</span>14h – 15h</div>
+          <div class="jrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            <div><b>Gymnase Pablo Picasso</b>1 All. Claude Monet<br>77420 Champs-sur-Marne<br>
+            <a href="https://www.google.com/maps/search/?api=1&query=Gymnase+Pablo+Picasso+1+All%C3%A9e+Claude+Monet+77420+Champs-sur-Marne" target="_blank" rel="noopener" data-i18n="open_maps">Ouvrir dans Google Maps</a></div>
+          </div>
+          <div class="jrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg>
+            <div data-i18n="jr_how">Remplissez le formulaire une fois par enfant. Nous vous recontacterons pour confirmer l'inscription.</div>
+          </div>
+          <div class="jrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg>
+            <div><span data-i18n="jr_pay">Adhésion enfant (moins de 14 ans) à régler en ligne :</span><br><a href="inscription.html#enfant" data-i18n="jr_pay_link">Payer l’adhésion enfant</a></div>
+          </div>
+          <p class="note" data-i18n="jr_note">Aucune expérience requise. Il suffit d'avoir envie de jouer et de s'amuser.</p>
+        </aside>
+        <div>
+          <div class="form-embed">
+            <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScXdxN8fbzBGvjjAEmem76QoSn2uV1bv4hTvFuVwhsgiMcHhQ/viewform?embedded=true" title="Inscription des jeunes / Junior registration" loading="lazy">Loading…</iframe>
+          </div>
+          <p class="form-alt"><span data-i18n="jr_alt">Le formulaire ne s'affiche pas ?</span> <a href="https://docs.google.com/forms/d/e/1FAIpQLScXdxN8fbzBGvjjAEmem76QoSn2uV1bv4hTvFuVwhsgiMcHhQ/viewform" target="_blank" rel="noopener" data-i18n="jr_alt_link">Ouvrir le formulaire dans un nouvel onglet</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHERE WE PLAY -->
+  <section id="where">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="where_title">Où nous jouons</h2>
+        <p data-i18n="where_sub">En salle pendant l'hiver, en plein air pendant l'été.</p>
+      </div>
+      <div class="tabs" role="tablist">
+        <button class="tab" role="tab" id="tab-indoor" aria-controls="map-panel" data-venue="indoor"><span data-i18n="tab_indoor">En salle, septembre à mai</span></button>
+        <button class="tab" role="tab" id="tab-outdoor" aria-controls="map-panel" data-venue="outdoor"><span data-i18n="tab_outdoor">Extérieur, juin à août</span></button>
+      </div>
+      <div class="map-card" id="map-panel" role="tabpanel">
+        <div class="map-info">
+          <div class="season" id="venue-season"></div>
+          <p id="venue-name" style="font-weight:700;font-size:1.15rem"></p>
+          <p id="venue-desc"></p>
+          <a id="venue-link" target="_blank" rel="noopener" data-i18n="open_maps">Ouvrir dans Google Maps</a>
+        </div>
+        <div class="map-frame">
+          <iframe id="venue-map" title="Map" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SPONSORS -->
+  <section id="sponsors" class="sponsors">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="sp_title">Nos partenaires</h2>
+        <p data-i18n="sp_sub">Merci à nos partenaires qui rendent possible le développement du cricket à Marne Masters.</p>
+      </div>
+
+      <article class="sponsor-main">
+        <div class="sponsor-logo">
+          <span class="ribbon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z"/></svg><span data-i18n="sp_main">Sponsor principal</span></span>
+          <a href="https://www.fdcc.fr" target="_blank" rel="noopener"><img src="fdcc-logo.png" alt="FDCC – Fiduciaire Digi’Compta &amp; Conseils" loading="lazy"></a>
+        </div>
+        <div class="sponsor-info">
+          <span class="kind" data-i18n="sp_kind">Cabinet d’expertise comptable</span>
+          <h3>FDCC – Fiduciaire Digi’Compta &amp; Conseils</h3>
+          <p class="desc" data-i18n="sp_desc">Cabinet d’expertise comptable basé à Noisy-le-Grand, FDCC accompagne les entreprises et les entrepreneurs dans leur gestion comptable, fiscale, sociale et juridique.</p>
+          <ul class="sponsor-facts">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><a href="https://www.google.com/maps/search/?api=1&query=14+Place+Georges+Pompidou+93160+Noisy-le-Grand" target="_blank" rel="noopener">14 Pl. Georges Pompidou, 93160 Noisy-le-Grand</a></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:polecompta@fdcc.fr">polecompta@fdcc.fr</a></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><a href="https://www.fdcc.fr" target="_blank" rel="noopener">www.fdcc.fr</a></li>
+          </ul>
+          <a class="btn btn-navy" href="https://www.fdcc.fr" target="_blank" rel="noopener" data-i18n="sp_visit">Visiter le site de FDCC</a>
+        </div>
+      </article>
+
+      <div class="become">
+        <div>
+          <h3 data-i18n="sp_become_t">Devenez partenaire du club</h3>
+          <p data-i18n="sp_become_d">Soutenez le cricket local, les équipes jeunes et féminines, et donnez de la visibilité à votre entreprise.</p>
+        </div>
+        <a class="btn btn-sun" href="#contact" id="become-sponsor" data-i18n="sp_become_btn">Nous contacter</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="wrap contact-grid">
+      <div class="side">
+        <h2 data-i18n="contact_title">Nous contacter</h2>
+        <p data-i18n="contact_sub">Pour rejoindre le club, demander un match en salle ou en extérieur, ou participer à une séance d'initiation, écrivez-nous. Nous répondons par e-mail.</p>
+      </div>
+      <form id="contact-form" action="https://formsubmit.co/cricketchampssurmarne@gmail.com" method="POST">
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <div class="field">
+          <label for="f-name" data-i18n="f_name">Nom</label>
+          <input id="f-name" name="name" required autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="f-email" data-i18n="f_email">E-mail</label>
+          <input id="f-email" name="email" type="email" required autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="f-phone" data-i18n="f_phone">Téléphone (facultatif)</label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="f-reason" data-i18n="f_reason">Objet</label>
+          <select id="f-reason" name="reason" required>
+            <option value="Join the club" data-i18n="r_join">Rejoindre le club</option>
+            <option value="Session d'initiation" data-i18n="r_init">Participer à une séance d'initiation</option>
+            <option value="Match request - indoor" data-i18n="r_indoor">Demander un match en salle</option>
+            <option value="Match request - outdoor" data-i18n="r_outdoor">Demander un match en extérieur</option>
+            <option value="Sponsorship" data-i18n="r_sponsor">Devenir partenaire / sponsor</option>
+            <option value="Other" data-i18n="r_other">Autre question</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label for="f-msg" data-i18n="f_msg">Message</label>
+          <textarea id="f-msg" name="message" required></textarea>
+        </div>
+        <div class="field full">
+          <button class="btn btn-sun" type="submit" id="f-submit" data-i18n="f_send" style="justify-self:start">Envoyer le message</button>
+        </div>
+        <p class="status" id="f-status" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section id="community">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 data-i18n="comm_title">Rejoignez notre communauté</h2>
+        <p data-i18n="comm_sub">Recevez les annonces de séances et de matchs, et suivez la vie du club.</p>
+      </div>
+      <div class="community-grid">
+        <a class="social s-group" href="https://chat.whatsapp.com/HmHMP0PpFwy5ePC0eLAhVS" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15 20c0-2.6 1.4-4.6 3-4.6s3.5 1.4 3.5 4.6"/></svg>
+          <strong data-i18n="c1_t">Groupe WhatsApp</strong>
+          <span data-i18n="c1_d">Toutes les annonces du club</span>
+        </a>
+        <a class="social s-chat" href="https://wa.me/33768768808" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/></svg>
+          <strong data-i18n="c2_t">Questions sur WhatsApp</strong>
+          <span>+33 7 68 76 88 08</span>
+        </a>
+        <a class="social s-insta" href="https://www.instagram.com/cricketchampssurmarne/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg>
+          <strong>Instagram</strong>
+          <span>@cricketchampssurmarne</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top">
+      <img src="logo.png" alt="" onerror="this.onerror=null;this.src=LOGO_FALLBACK">
+      <span>Marne Masters<small>Club de Cricket</small></span>
+    </a>
+    <p class="foot-sponsor"><span data-i18n="sp_main">Sponsor principal</span> : <a href="https://www.fdcc.fr" target="_blank" rel="noopener">FDCC</a></p>
+    <p>One ball at a time, One Match at a time. &copy; <span id="year"></span></p>
+  </div>
+</footer>
+
+<!-- Events are edited in events.js -->
+<script src="events.js"></script>
+<script>
+/* ---------------- Translations ---------------- */
+const T = {
+  fr:{
+    nav_don:"Faire un don",dn_eyebrow:"Faire un don",dn_title:"Le cricket, ici et pour tous : aidez-nous à faire grandir le club !",dn_p1:"Le Marne Masters Club de Cricket rassemble des passionnés de tous horizons autour de l'un des sports les plus populaires au monde. Débutants curieux, joueurs confirmés, jeunes et moins jeunes : chez nous, chacun trouve sa place, dans le respect, l'esprit d'équipe et le fair-play qui font l'âme du cricket.",dn_p2:"Mais faire vivre le cricket a un coût. Battes, casques, protections, balles, filets d'entraînement, location de terrain, inscriptions aux tournois… Les cotisations de nos membres ne suffisent pas à tout couvrir.",dn_uses_t:"Votre don servira directement à :",dn_u1:"équiper les nouveaux joueurs en matériel de protection, pour que personne ne renonce faute de moyens ;",dn_u2:"financer nos créneaux d'entraînement et la location du terrain ;",dn_u3:"participer aux championnats et aux tournois ;",dn_u4:"organiser des séances d'initiation gratuites pour faire découvrir le cricket autour de nous.",dn_goal_l:"Notre objectif",dn_goal_d:"pour lancer la saison 2027 dans les meilleures conditions.",dn_tax_t:"Un geste qui vous coûte moins que vous ne le pensez",dn_tax_d:"Votre don ouvre droit à une réduction d'impôt de 66 % de son montant, dans la limite de 20 % de votre revenu imposable. Un don de 50 € ne vous revient ainsi qu'à 17 €.",dn_calc_l:"Si je donne",dn_calc_r:"il me revient réellement à",dn_deadline:"Donnez avant le 31 décembre pour en profiter dès votre déclaration de revenus 2026.",dn_secure:"Paiement 100 % sécurisé via HelloAsso, qui ne prélève aucune commission : l'intégralité de votre don revient au club.",dn_thanks:"Chaque euro compte. Merci de faire partie de l'aventure !",dn_sign:"L'équipe du Marne Masters Club de Cricket",dn_open:"Faire un don sur HelloAsso",
+    nav_sponsors:"Partenaires",sp_title:"Nos partenaires",sp_sub:"Merci à nos partenaires qui rendent possible le développement du cricket à Marne Masters.",sp_main:"Sponsor principal",sp_kind:"Cabinet d’expertise comptable",sp_desc:"Cabinet d’expertise comptable basé à Noisy-le-Grand, FDCC accompagne les entreprises et les entrepreneurs dans leur gestion comptable, fiscale, sociale et juridique.",sp_visit:"Visiter le site de FDCC",sp_become_t:"Devenez partenaire du club",sp_become_d:"Soutenez le cricket local, les équipes jeunes et féminines, et donnez de la visibilité à votre entreprise.",sp_become_btn:"Nous contacter",r_sponsor:"Devenir partenaire / sponsor",
+    nav_juniors:"Jeunes",jr_title:"Entraînement des jeunes",jr_sub:"Parents, inscrivez vos enfants à nos séances du dimanche avec le formulaire ci-dessous.",jr_day:"Chaque dimanche",jr_how:"Remplissez le formulaire une fois par enfant. Nous vous recontacterons pour confirmer l'inscription.",jr_note:"Aucune expérience requise. Il suffit d'avoir envie de jouer et de s'amuser.",jr_alt:"Le formulaire ne s'affiche pas ?",jr_alt_link:"Ouvrir le formulaire dans un nouvel onglet",
+    menu:"Menu",nav_about:"Le club",nav_events:"Événements",nav_where:"Où jouer",nav_community:"Communauté",nav_join:"Inscription",nav_contact:"Contact",jr_pay:"Adhésion enfant (moins de 14 ans) à régler en ligne :",jr_pay_link:"Payer l’adhésion enfant",
+    hero_lead:"Marne Masters Club de Cricket. Ouvert à tous, aucune expérience requise.",hero_join:"S’inscrire au club",hero_events:"Voir les événements",
+    about_title:"Ce que nous faisons",
+    about_intro:'Le cricket est suivi par plus de <span class="fans">2,5 milliards</span> de fans dans le monde. Nous voulons que chacun, ici, puisse le découvrir et y jouer.',
+    p1_t:"Faire connaître le cricket",p1_d:"Un des sports les plus suivis au monde, encore peu connu en France. Nous le faisons découvrir autour de nous.",
+    p2_t:"Initier et former",p2_d:"Des séances pour apprendre aux habitants les règles, les gestes et le plaisir du jeu.",
+    p3_t:"Équipes jeunes et féminines",p3_d:"En France, le cricket se joue surtout entre hommes. Nous voulons être l'un des premiers clubs français avec de vraies équipes jeunes et féminines.",
+    p4_t:"Ouvert à tous",p4_d:"Aucune expérience requise. Venez simplement avec l'envie de jouer et de vous amuser.",
+    values_lead:"Nous respectons et défendons les valeurs de la République.",
+    events_title:"Prochains événements",events_sub:"Séances d'initiation, entraînements et matchs. Venez essayer, c'est le meilleur moyen de commencer.",
+    events_empty:'Aucun événement prévu pour le moment. <a href="https://chat.whatsapp.com/HmHMP0PpFwy5ePC0eLAhVS" target="_blank" rel="noopener">Rejoignez le groupe WhatsApp</a> pour être prévenu du prochain.',
+    where_title:"Où nous jouons",where_sub:"En salle pendant l'hiver, en plein air pendant l'été.",
+    tab_indoor:"En salle, septembre à mai",tab_outdoor:"Extérieur, juin à août",now:"En ce moment",
+    in_season:"Hiver, en salle",in_name:"Gymnase Pablo Picasso",in_desc:"1 All. Claude Monet, 77420 Champs-sur-Marne. Nos séances et matchs en salle de septembre à mai.",
+    out_season:"Été, en extérieur",out_name:"Terrain extérieur",out_desc:"Nos séances et matchs en plein air de juin à août.",
+    open_maps:"Ouvrir dans Google Maps",
+    contact_title:"Nous contacter",contact_sub:"Pour rejoindre le club, demander un match en salle ou en extérieur, ou participer à une séance d'initiation, écrivez-nous. Nous répondons par e-mail.",
+    f_name:"Nom",f_email:"E-mail",f_phone:"Téléphone (facultatif)",f_reason:"Objet",f_msg:"Message",f_send:"Envoyer le message",f_sending:"Envoi en cours…",
+    r_join:"Rejoindre le club",r_init:"Participer à une séance d'initiation",r_indoor:"Demander un match en salle",r_outdoor:"Demander un match en extérieur",r_other:"Autre question",
+    f_ok:"Message envoyé. Nous vous répondrons bientôt par e-mail.",
+    f_err:"Le message n'a pas pu être envoyé. Vérifiez votre connexion et réessayez, ou écrivez-nous sur WhatsApp au +33 7 68 76 88 08.",
+    comm_title:"Rejoignez notre communauté",comm_sub:"Recevez les annonces de séances et de matchs, et suivez la vie du club.",
+    c1_t:"Groupe WhatsApp",c1_d:"Toutes les annonces du club",c2_t:"Questions sur WhatsApp"
+  },
+  en:{
+    nav_don:"Donate",dn_eyebrow:"Donate",dn_title:"Cricket, here and for everyone: help us grow the club!",dn_p1:"Marne Masters Club de Cricket brings together enthusiasts from all walks of life around one of the most popular sports in the world. Curious beginners, experienced players, young and not so young: everyone finds their place with us, in the respect, team spirit and fair play that are the soul of cricket.",dn_p2:"But keeping cricket alive has a cost. Bats, helmets, pads, balls, practice nets, ground hire, tournament entry fees… Our members' fees are not enough to cover everything.",dn_uses_t:"Your donation will directly help us:",dn_u1:"equip new players with protective gear, so that nobody gives up for lack of means;",dn_u2:"pay for our training slots and ground hire;",dn_u3:"take part in championships and tournaments;",dn_u4:"run free beginner sessions to introduce cricket to our community.",dn_goal_l:"Our goal",dn_goal_d:"to start the 2027 season in the best conditions.",dn_tax_t:"A gift that costs you less than you think",dn_tax_d:"French taxpayers get an income tax reduction of 66% of the donation, up to 20% of taxable income. A €50 donation therefore costs you only €17.",dn_calc_l:"If I give",dn_calc_r:"it really costs me",dn_deadline:"Give before 31 December to benefit in your 2026 income tax return.",dn_secure:"100% secure payment with HelloAsso, which takes no commission: your entire donation goes to the club.",dn_thanks:"Every euro counts. Thank you for being part of the adventure!",dn_sign:"The Marne Masters Club de Cricket team",dn_open:"Donate on HelloAsso",
+    nav_sponsors:"Sponsors",sp_title:"Our sponsors",sp_sub:"Thank you to the partners who help us grow cricket at Marne Masters.",sp_main:"Main sponsor",sp_kind:"Chartered accountancy firm",sp_desc:"An accountancy firm based in Noisy-le-Grand, FDCC supports businesses and entrepreneurs with their accounting, tax, payroll and legal management.",sp_visit:"Visit the FDCC website",sp_become_t:"Become a club sponsor",sp_become_d:"Support local cricket and our junior and women’s teams, and give your business visibility.",sp_become_btn:"Get in touch",r_sponsor:"Become a partner / sponsor",
+    nav_juniors:"Juniors",jr_title:"Junior training",jr_sub:"Parents, register your children for our Sunday sessions using the form below.",jr_day:"Every Sunday",jr_how:"Fill in the form once per child. We will get back to you to confirm the registration.",jr_note:"No experience needed. Just bring the spirit to play and enjoy the game.",jr_alt:"Form not showing?",jr_alt_link:"Open the form in a new tab",
+    menu:"Menu",nav_about:"The club",nav_events:"Events",nav_where:"Where we play",nav_community:"Community",nav_join:"Register",nav_contact:"Contact",jr_pay:"Child membership (under 14) is paid online:",jr_pay_link:"Pay the child membership",
+    hero_lead:"Marne Masters Club de Cricket. Open to everyone, no experience needed.",hero_join:"Register for the club",hero_events:"See upcoming events",
+    about_title:"What we do",
+    about_intro:'Cricket is followed by over <span class="fans">2.5 billion</span> fans worldwide. We want everyone here to be able to discover it and play.',
+    p1_t:"Promote cricket",p1_d:"One of the most followed sports in the world, still little known in France. We bring it to our community.",
+    p2_t:"Teach and train",p2_d:"Sessions that teach local residents the rules, the skills and the joy of the game.",
+    p3_t:"Junior and women's teams",p3_d:"In France, cricket is mostly played by men. We aim to be one of the first French clubs with proper junior and women's teams.",
+    p4_t:"Open to everyone",p4_d:"No prior experience required. Just bring the spirit to play and enjoy the game.",
+    values_lead:"We respect and uphold the values of the French Republic.",
+    events_title:"Upcoming events",events_sub:"Beginner sessions, training and matches. Coming along is the best way to start.",
+    events_empty:'No events scheduled right now. <a href="https://chat.whatsapp.com/HmHMP0PpFwy5ePC0eLAhVS" target="_blank" rel="noopener">Join the WhatsApp community</a> to hear about the next one.',
+    where_title:"Where we play",where_sub:"Indoors in winter, outdoors in summer.",
+    tab_indoor:"Indoor, September to May",tab_outdoor:"Outdoor, June to August",now:"Now",
+    in_season:"Winter, indoor",in_name:"Gymnase Pablo Picasso",in_desc:"1 All. Claude Monet, 77420 Champs-sur-Marne. Our indoor sessions and matches from September to May.",
+    out_season:"Summer, outdoor",out_name:"Outdoor ground",out_desc:"Our outdoor sessions and matches from June to August.",
+    open_maps:"Open in Google Maps",
+    contact_title:"Contact us",contact_sub:"To join the club, request a match indoor or outdoor, or take part in a session d'initiation (beginner session), send us a message. We reply by email.",
+    f_name:"Name",f_email:"Email",f_phone:"Phone (optional)",f_reason:"Subject",f_msg:"Message",f_send:"Send message",f_sending:"Sending…",
+    r_join:"Join the club",r_init:"Take part in a session d'initiation",r_indoor:"Request an indoor match",r_outdoor:"Request an outdoor match",r_other:"Other question",
+    f_ok:"Message sent. We'll reply by email soon.",
+    f_err:"The message couldn't be sent. Check your connection and try again, or message us on WhatsApp at +33 7 68 76 88 08.",
+    comm_title:"Join our community",comm_sub:"Get announcements about sessions and matches, and follow club life.",
+    c1_t:"WhatsApp community",c1_d:"All club announcements",c2_t:"Questions on WhatsApp"
+  }
+};
+
+const VENUES = {
+  indoor:{
+    map:"https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d4462.012967747419!2d2.6106966708455737!3d48.84065937995965!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e60fc3458d9f41%3A0xbe641aef6d94e87e!2sGymnase%20Pablo%20Picasso!5e1!3m2!1sen!2sfr!4v1791531124717!5m2!1sen!2sfr",
+    link:"https://www.google.com/maps/search/?api=1&query=Gymnase+Pablo+Picasso+1+All%C3%A9e+Claude+Monet+77420+Champs-sur-Marne",
+    keys:["in_season","in_name","in_desc"]
+  },
+  outdoor:{
+    map:"https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d2652.5921839871853!2d2.5849636694031535!3d48.850788763892794!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sfr!4v1791531192126!5m2!1sen!2sfr",
+    link:"https://www.google.com/maps/search/?api=1&query=48.850788763892794,2.5849636694031535",
+    keys:["out_season","out_name","out_desc"]
+  }
+};
+
+let lang = "fr";
+try { lang = localStorage.getItem("mm-lang") || "fr"; } catch(e){}
+const month = new Date().getMonth() + 1;
+const currentVenue = (month >= 6 && month <= 8) ? "outdoor" : "indoor";
+let venue = currentVenue;
+
+function setLang(l){
+  lang = l;
+  document.documentElement.lang = l;
+  try { localStorage.setItem("mm-lang", l); } catch(e){}
+  document.querySelectorAll("[data-i18n]").forEach(el => { const v = T[l][el.dataset.i18n]; if (v) el.textContent = v; });
+  document.querySelectorAll("[data-i18n-html]").forEach(el => { el.innerHTML = T[l][el.dataset.i18nHtml]; });
+  document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === l));
+  markNow(); showVenue(venue, false); renderEvents(); if (typeof donCost === "function") donCost();
+}
+
+/* ---------------- Events ---------------- */
+function esc(s){ return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function renderEvents(){
+  const list = document.getElementById("event-list");
+  const today = new Date(); today.setHours(0,0,0,0);
+  const pick = (e, k) => (lang === "en" && e[k + "_en"]) ? e[k + "_en"] : e[k];
+  const items = (typeof EVENTS !== "undefined" ? EVENTS : [])
+    .map(e => ({...e, title:pick(e,"title"), place:pick(e,"place"), details:pick(e,"details"), tag:pick(e,"tag"), d:new Date(e.date + "T00:00:00")}))
+    .filter(e => !isNaN(e.d) && e.d >= today)
+    .sort((a,b) => a.d - b.d);
+  if (!items.length){ list.innerHTML = `<div class="empty">${T[lang].events_empty}</div>`; return; }
+  const loc = lang === "fr" ? "fr-FR" : "en-GB";
+  list.innerHTML = items.map(e => `
+    <article class="event">
+      <div class="date">
+        <div class="d">${e.d.getDate()}</div>
+        <div class="m">${e.d.toLocaleDateString(loc,{month:"short"})} ${e.d.getFullYear() !== today.getFullYear() ? e.d.getFullYear() : ""}</div>
+        <div class="w">${e.d.toLocaleDateString(loc,{weekday:"long"})}</div>
+      </div>
+      <div>
+        <h3>${esc(e.title)}</h3>
+        <p class="meta">${[e.time, e.place].filter(Boolean).map(esc).join(", ")}</p>
+        ${e.details ? `<p class="details">${esc(e.details)}</p>` : ""}
+      </div>
+      ${e.tag ? `<span class="tag">${esc(e.tag)}</span>` : ""}
+    </article>`).join("");
+}
+
+/* ---------------- Map ---------------- */
+function markNow(){
+  document.querySelectorAll(".tab .now").forEach(n => n.remove());
+  const b = document.createElement("span"); b.className = "now"; b.textContent = T[lang].now;
+  document.getElementById("tab-" + currentVenue).appendChild(b);
+}
+function showVenue(v, reloadMap = true){
+  venue = v;
+  const V = VENUES[v];
+  document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-selected", t.dataset.venue === v));
+  document.getElementById("venue-season").textContent = T[lang][V.keys[0]];
+  document.getElementById("venue-name").textContent = T[lang][V.keys[1]];
+  document.getElementById("venue-desc").textContent = T[lang][V.keys[2]];
+  document.getElementById("venue-link").href = V.link;
+  const f = document.getElementById("venue-map");
+  if (reloadMap || !f.src) f.src = V.map;
+  f.title = T[lang][V.keys[1]];
+}
+document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () => showVenue(t.dataset.venue)));
+
+/* ---------------- Contact form (FormSubmit -> email) ---------------- */
+const form = document.getElementById("contact-form");
+form.addEventListener("submit", async ev => {
+  ev.preventDefault();
+  const status = document.getElementById("f-status"), btn = document.getElementById("f-submit");
+  status.className = "status"; status.textContent = "";
+  btn.disabled = true; btn.textContent = T[lang].f_sending;
+  const data = Object.fromEntries(new FormData(form));
+  data._subject = "Marne Masters website: " + data.reason + " (" + data.name + ")";
+  data._replyto = data.email;
+  try {
+    const r = await fetch("https://formsubmit.co/ajax/cricketchampssurmarne@gmail.com", {
+      method:"POST", headers:{"Content-Type":"application/json","Accept":"application/json"}, body:JSON.stringify(data)
+    });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || j.success === "false" || j.success === false) throw new Error(j.message || "error");
+    status.className = "status ok"; status.textContent = T[lang].f_ok; form.reset();
+  } catch(e){
+    status.className = "status err"; status.textContent = T[lang].f_err;
+  } finally {
+    btn.disabled = false; btn.textContent = T[lang].f_send;
+  }
+});
+
+/* "Become a sponsor" button pre-selects the matching subject in the form */
+document.getElementById("become-sponsor").addEventListener("click", () => { document.getElementById("f-reason").value = "Sponsorship"; });
+
+/* ---------------- Menu, language, year ---------------- */
+const menuBtn = document.querySelector(".menu-btn"), links = document.getElementById("links");
+menuBtn.addEventListener("click", () => { const o = links.classList.toggle("open"); menuBtn.setAttribute("aria-expanded", o); });
+links.querySelectorAll("a").forEach(a => a.addEventListener("click", () => { links.classList.remove("open"); menuBtn.setAttribute("aria-expanded", false); }));
+document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
+document.getElementById("year").textContent = new Date().getFullYear();
+
+/* ---------------- Donations ---------------- */
+function donCost(){
+  const v = parseFloat(document.getElementById("dn-amount").value) || 0;
+  const cost = Math.max(0, v - Math.round(v * 0.66 * 100) / 100);
+  const n = cost.toLocaleString(lang === "fr" ? "fr-FR" : "en-GB", {maximumFractionDigits: 2});
+  document.getElementById("dn-cost").textContent = lang === "fr" ? n + " €" : "€" + n;
+}
+document.getElementById("dn-amount").addEventListener("input", donCost);
+/* the "give before 31 December" line shows only in December */
+if (new Date().getMonth() !== 11) document.getElementById("dn-deadline").hidden = true;
+/* HelloAsso tells the page how tall its form is */
+window.addEventListener("message", e => {
+  const f = document.getElementById("ha-don");
+  if (f && e.source === f.contentWindow && e.data && e.data.height) f.style.height = e.data.height + "px";
+});
+
+showVenue(currentVenue);
+setLang(lang);
+</script>
+</body>
+</html>
